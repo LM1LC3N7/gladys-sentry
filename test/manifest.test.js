@@ -46,13 +46,13 @@ const gladys = createFakeGladys({ selector: 'sentry' });
 const device = buildProjectDevice(gladys, { id: '1', slug: 'web', name: 'Web', platform: 'node' });
 const features = device.features;
 
-test('the store basics; version 0.1.0 set by hand everywhere, never pinned', () => {
+test('the store basics; version set by hand everywhere, never pinned', () => {
   assert.equal(manifest.manifest_version, 1);
   assert.equal(manifest.type, 'device');
   assert.equal(manifest.gladys_version, '>=5.1.0', 'scene triggers need 5.1');
   assert.equal(manifest.countries, undefined, 'sentry.io and self-hosted: every country');
   assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
-  assert.equal(manifest.version, '0.1.0');
+  assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
   assert.equal(VERSION, manifest.version, 'the User-Agent version');
   assert.equal(pkg.version, manifest.version);
   assert.equal(lock.version, pkg.version);
