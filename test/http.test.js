@@ -29,6 +29,8 @@ async function serve(t, handler) {
   return { url: `http://127.0.0.1:${server.address().port}`, requests };
 }
 
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+
 test('GET with the token in the Authorization header, our User-Agent, no compression', async (t) => {
   const srv = await serve(t, (req, res) => res.end('[]'));
   const res = await httpGet(`${srv.url}/api/0/x/?a=1`, {
@@ -42,9 +44,9 @@ test('GET with the token in the Authorization header, our User-Agent, no compres
   assert.equal(url, '/api/0/x/?a=1');
   assert.equal(headers.authorization, `Bearer ${TOKEN}`);
   assert.equal(headers['accept-encoding'], 'identity');
-  assert.match(
+  assert.equal(
     headers['user-agent'],
-    /^gladys-sentry\/0\.1\.0 \(\+https:\/\/github\.com\/LM1LC3N7\/gladys-sentry\)$/,
+    `gladys-sentry/${pkg.version} (+https://github.com/LM1LC3N7/gladys-sentry)`,
   );
 });
 

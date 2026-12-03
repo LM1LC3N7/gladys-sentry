@@ -1,10 +1,15 @@
+import { readFileSync } from 'node:fs';
+
 // -----------------------------------------------------------------------------
 // Keys, limits and timings. The manifest keys, the external id shapes and the
 // feature keys are stored in user devices and scenes: never rename them
 // (test/manifest.test.js ties them to the manifest).
 // -----------------------------------------------------------------------------
 
-export const VERSION = '0.1.0';
+/** The version of the package (the release bumps it): the User-Agent follows. */
+export const VERSION = JSON.parse(
+  readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+).version;
 export const USER_AGENT = `gladys-sentry/${VERSION} (+https://github.com/LM1LC3N7/gladys-sentry)`;
 
 export const ACTIONS = Object.freeze({
