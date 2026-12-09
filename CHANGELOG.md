@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of Sentry (with its trademark notice)
@@ -34,6 +36,7 @@ the notes of the version's GitHub Release.
   hours and newest issue; "New Sentry issue" and "Sentry error spike" scene
   triggers; read only, with a personal auth token.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-sentry/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-sentry/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-sentry/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-sentry/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-sentry/releases/tag/v0.1.1
