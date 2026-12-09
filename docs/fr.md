@@ -123,3 +123,5 @@ d'une empreinte salée de la configuration refusée (trop peu pour aider à
 deviner un jeton ; effacés par un succès). Les titres des problèmes restent
 dans Gladys (états des appareils, variables de scène) : ils peuvent citer des
 données de vos applications.
+
+Sentry et son logo sont des marques de Functional Software, Inc. Cette intégration est non officielle, sans lien avec Functional Software, Inc. ni approuvée par Functional Software, Inc.

@@ -35,3 +35,5 @@ See [CLAUDE.md](CLAUDE.md) for the architecture and the rules, and
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 Sentry itself is under the Functional Source License: this integration only
 calls its API, no Sentry code is included.
+
+Sentry and its logo are trademarks of Functional Software, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Functional Software, Inc.

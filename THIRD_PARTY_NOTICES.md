@@ -23,8 +23,7 @@ converting to Apache-2.0 after two years). This integration only calls the
 API of a Sentry the user already has (sentry.io or self-hosted): no Sentry
 code is included, run nor redistributed.
 
-Sentry is a trademark of Functional Software, Inc. This integration is
-unofficial and not affiliated with Sentry.
-
 The only runtime dependency, `@gladysassistant/integration-sdk`, is
 Apache-2.0 and installed by npm.
+
+Sentry and its logo are trademarks of Functional Software, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Functional Software, Inc.

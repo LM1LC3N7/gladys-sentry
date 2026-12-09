@@ -66,6 +66,7 @@ to date at the end of every milestone.
   state as a reference, never fires).
 - **Timers**: every timer goes through `schedule()`, which refuses a
   non-finite delay and caps at 2^31-1 ms (wave 1 lesson).
+- Logo (2026-12-09): official, sentry.io/branding (logo generator for "reporters and partners", wordmark SVG, dark version); terms have no logo clause; owner Functional Software, Inc. read in the footer ("Sentry is a registered trademark of Functional Software, Inc.").
 
 ## Next patch
 

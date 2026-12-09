@@ -109,3 +109,5 @@ trigger) and, after a refusal, 8 bits of a salted fingerprint of the refused
 configuration (too little to help guess a token; erased by a success). Issue
 titles stay in Gladys (device states, scene variables): they may quote data of
 your applications.
+
+Sentry and its logo are trademarks of Functional Software, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Functional Software, Inc.
